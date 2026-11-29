@@ -1,6 +1,6 @@
 cask "rebind" do
-  version "1.4.0"
-  sha256 "c039f4cdfb4d8387b5fe5977c5d8d6064a79c0471b98943c903241c2a55ee56f"
+  version "1.4.1"
+  sha256 "44d2b2ea87d030211105654edb6fe1a6c4144738771979f1ad730282a4734444"
 
   url "https://github.com/Blinks44/rebind/releases/download/v#{version}/Rebind.dmg"
   name "Rebind"
