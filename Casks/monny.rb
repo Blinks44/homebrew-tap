@@ -1,6 +1,6 @@
 cask "monny" do
-  version "1.8.5"
-  sha256 "7b606fb828222294dd6817d3b56ceba4cb7f81dd19ca66be4181fac6218197b6"
+  version "1.8.6"
+  sha256 "554b846f8a7312635b22dd2a894e1080ef657a925263864a1aff9d0c0f7ad55d"
 
   url "https://github.com/Blinks44/monny/releases/download/v#{version}/Monny.dmg"
   name "Monny"
