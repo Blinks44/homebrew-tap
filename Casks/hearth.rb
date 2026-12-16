@@ -1,9 +1,9 @@
 cask "hearth" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.5.1"
-  sha256 arm:   "356359979bfe642e4efb9546226570aebb4479cd2aad6765b200194f393cbd5f",
-         intel: "41aadab76c9fc3c4272ee07a748d21543a5cc42a6f810ca5dd9864e32eedbc89"
+  version "1.6.0"
+  sha256 arm:   "292f44d6029daf4026b419ab198f9833b1fb8793288107bded9069b59313169c",
+         intel: "a2bd3fd57b7723b5255b9baec7b7a7273a6a10856224acfed52d9aa3aba6a896"
 
   url "https://github.com/Blinks44/hearth/releases/download/v#{version}/hearth-#{version}-#{arch}.dmg"
   name "Hearth"
